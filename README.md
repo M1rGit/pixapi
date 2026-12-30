@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" width="400" alt="pixapi logo">
+  <img src="logo.png" width="600" alt="pixapi logo">
 </p>
 
 # PIXAPI
@@ -47,3 +47,8 @@ pixapi:clear()
 
 ## Дополнение
 - Планируется добавить поддержку `RGB` цветов в `HEX` кодировке
+
+## Пример пиксельной картинки
+<p align="center">
+  <img src="example.webp" width="600" alt="pixapi logo">
+</p>
